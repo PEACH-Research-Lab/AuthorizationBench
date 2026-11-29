@@ -166,9 +166,7 @@ the authorization boundary. See
 ## Dataset and reproducibility
 
 The Hugging Face dataset contains post-hoc verdicts for all **6,864 runs** and
-the **4,981 retained original trajectory files**. For 1,883 runs whose
-original run directories were no longer available, the dataset retains the
-verdict and run metadata and marks `trajectory_available=false`.
+the **retained original trajectory files**.
 
 ## License and source material
 
